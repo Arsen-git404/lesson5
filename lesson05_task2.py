@@ -15,3 +15,4 @@ blue_button = driver.find_element(By.CSS_SELECTOR, "button.btn-primary").click()
 
 sleep(10)
 
+
