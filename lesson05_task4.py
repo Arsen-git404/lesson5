@@ -1,7 +1,6 @@
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 
-
 driver = webdriver.Firefox()
 driver.get("https://the-internet.herokuapp.com/login")
 
@@ -14,6 +13,7 @@ password_input.send_keys("SuperSecretPassword!")
 button = driver.find_element(By.CSS_SELECTOR, "button.radius")
 button.click()
 
-
+flash = driver.find_element(By.CSS_SELECTOR, "div#flash")
+print(flash.text)
 
 driver.quit()
